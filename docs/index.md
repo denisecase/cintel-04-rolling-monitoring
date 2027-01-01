@@ -2,7 +2,9 @@
 
 Continuous Intelligence | Project 04 | Example Report
 
-## Overview
+## Example Project
+
+### Overview
 
 This project investigates how rolling statistics
 can reveal patterns in system behavior over time.
@@ -11,7 +13,7 @@ Individual measurements may fluctuate.
 Rolling analysis provides a way to examine
 recent behavior while reducing short-term variation.
 
-## Data
+### Data
 
 The example dataset contains 15 time-ordered observations
 collected at five-minute intervals.
@@ -25,7 +27,7 @@ Each observation includes:
 
 [View Example Dataset](https://github.com/denisecase/cintel-04-rolling-monitoring/blob/main/data/system_metrics_timeseries.csv)
 
-## Methods
+### Methods
 
 The pipeline sorts observations by timestamp
 and computes rolling averages using a window
@@ -43,7 +45,7 @@ observation and the two preceding observations.
 The first two rows have no rolling average
 because the full window is not yet available.
 
-## Results
+### Results
 
 The rolling metrics show several changes in activity.
 
@@ -55,6 +57,38 @@ The rolling metrics show several changes in activity.
 | 09:10 |           198.33 |           7.67 |
 
 [View Rolling Monitoring Results](https://github.com/denisecase/cintel-04-rolling-monitoring/blob/main/artifacts/rolling_metrics.csv)
+
+### Interpretation
+
+The rolling averages reveal periods of increasing
+activity, declining activity, and renewed growth.
+
+Toward the end of the observation period,
+request counts and error counts both increase.
+
+This suggests that growing workload may coincide
+with additional errors, although the data
+does not establish a causal relationship.
+
+### Limitations
+
+Rolling averages smooth short-term variation,
+but may delay detection of sudden changes.
+
+The example uses a fixed three-observation window.
+Different window sizes may reveal different patterns.
+
+The pipeline does not yet classify anomalies
+or issue monitoring alerts.
+
+### Conclusion
+
+Rolling monitoring adds a temporal perspective
+to system analysis.
+
+It provides a foundation for identifying developing
+patterns and determining when further investigation
+may be useful.
 
 ## Perform Initial Technical Modification
 
@@ -81,37 +115,38 @@ Replace this with a description of what you observed after making the change.
 Did it match your prediction?
 Briefly explain.
 
-## Interpretation
+## Custom Project
 
-The rolling averages reveal periods of increasing
-activity, declining activity, and renewed growth.
+Complete the sections that fit this project.
+Leave the others for later.
 
-Toward the end of the observation period,
-request counts and error counts both increase.
+### System and Question
 
-This suggests that growing workload may coincide
-with additional errors, although the data
-does not establish a causal relationship.
+Replace this with the system you are monitoring and your question.
 
-## Limitations
+### Data
 
-Rolling averages smooth short-term variation,
-but may delay detection of sudden changes.
+Replace this with a description of your observations.
 
-The example uses a fixed three-observation window.
-Different window sizes may reveal different patterns.
+### Signals
 
-The pipeline does not yet classify anomalies
-or issue monitoring alerts.
+Replace this with the signals you calculated and why they are useful.
 
-## Conclusion
+### Detection Rules
 
-Rolling monitoring adds a temporal perspective
-to system analysis.
+Replace this with your thresholds and why they are reasonable.
 
-It provides a foundation for identifying developing
-patterns and determining when further investigation
-may be useful.
+### Change Over Time
+
+Replace this with your rolling windows or baseline comparison.
+
+### Assessment
+
+Replace this with what the evidence says about the system.
+
+### Limitations
+
+Replace this with what your approach could miss.
 
 ## Documentation Index
 
