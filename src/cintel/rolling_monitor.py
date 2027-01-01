@@ -61,8 +61,8 @@ import logging
 from pathlib import Path
 from typing import Final
 
-from datafun_toolkit.logger import get_logger, log_header, log_path
 import polars as pl
+from privacy_logger.logger import get_logger, log_header, log_path
 
 from cintel.utils_system import compute_rolling_metrics, load_timeseries_metrics
 
